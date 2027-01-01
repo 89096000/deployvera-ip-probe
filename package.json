@@ -1,0 +1,9 @@
+{
+  "name": "deployvera-ip-probe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny probe that reports the egress IP, geolocation and ASN of the host it runs on.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
